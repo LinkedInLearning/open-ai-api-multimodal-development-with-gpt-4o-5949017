@@ -19,11 +19,23 @@ NOTE: The first code block may take a while to load because the environment has 
 
 ## Installing
 It is recommended you run these exercise files in GitHub Codespaces. This gives you a pre-configured Python environment for the Jupyter Notebooks to run.
-To use the exercise files, follow these steps:
+
+### No-config AI access with GitHub Models
+In Codespaces the project is set up to use GitHub Models to deliver zero-config access to OpenAI and other AI models. You can follow the course using the exercise files as-is without setting up access keys to GitHub or OpenAI
+
+### Local development with GitHub Models
+To use the exercise files with GitHub Models locally:
+1. In the root folder, rename the file `env-template` to `.env`.
+2. Go to [https://github.com/settings/personal-access-tokens/new] and generate a new Personal Access Token
+3. In `.env` add the token in the `GITHUB_TOKEN` field.
+
+### Using the OpenAI API
+To use the OpenAI API with the exercise files, follow these steps:
 1. In the root folder, rename the file `env-template` to `.env`.
 2. Go to [https://platform.openai.com/api-keys](https://platform.openai.com/api-keys).
 3. Generate a new key and copy the key to your clipboard.
 4. In `.env` add the key without quotes or parentheses.
+5. In the exercise files, swap out the code using GitHub Models for the provided alternatives using OpenAI API.
 
 
 [0]: # (Replace these placeholder URLs with actual course URLs)
